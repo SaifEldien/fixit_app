@@ -1,0 +1,374 @@
+{
+  "@@locale": "en",
+  "appTitle": "FixIt",
+  "settings": "Settings",
+  "appearance": "Appearance",
+  "language": "Language",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "langSystem": "System default",
+  "langEnglish": "English",
+  "langArabic": "Arabic",
+  "splashServiceReachable": "Service reachable",
+  "splashOfflineDemo": "Offline / demo mode",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingGetStarted": "Get started",
+  "onboardingSlide1Title": "Find experts near you.",
+  "onboardingSlide1Subtitle": "Book trusted technicians for plumbing, electrical, and more.",
+  "onboardingSlide2Title": "Track your technician in real-time.",
+  "onboardingSlide2Subtitle": "Watch progress on the map from dispatch to arrival.",
+  "onboardingSlide3Title": "Secure payments and verified reviews.",
+  "onboardingSlide3Subtitle": "Transparent pricing and community ratings you can trust.",
+  "welcomeBack": "Welcome back",
+  "signInSubtitle": "Sign in with phone or email",
+  "phoneOrEmail": "Phone or email",
+  "password": "Password",
+  "forgotPassword": "Forgot password",
+  "signIn": "Sign in",
+  "newHere": "New here?",
+  "alreadyHaveAccount": "Already have an account?",
+  "createAccount": "Create account",
+  "createAccountTitle": "Create account",
+  "fullName": "Full name",
+  "email": "Email",
+  "phone": "Phone",
+  "iAmA": "I am a",
+  "roleClient": "Client",
+  "roleTechnician": "Technician",
+  "specialization": "Specialization",
+  "register": "Register",
+  "forgotPasswordTitle": "Forgot password",
+  "resetViaEmailOrPhone": "Reset via email or phone",
+  "emailLabel": "Email",
+  "phoneLabel": "Phone",
+  "sendCode": "Send code",
+  "forgotPhoneDevNote": "OTP is logged on the server console (dev). Add /api/auth/reset-password-phone to complete this flow.",
+  "resetPasswordTitle": "Reset password",
+  "resetPasswordOpenFromEmail": "Open this screen from the email reset link flow.",
+  "newPasswordTitle": "New password",
+  "passwordUpdated": "Password updated. Sign in.",
+  "sixDigitCode": "6-digit code",
+  "newPassword": "New password",
+  "confirmPassword": "Confirm password",
+  "passwordsNoMatch": "Passwords do not match",
+  "updatePassword": "Update password",
+  "emailColon": "Email: {email}",
+  "@emailColon": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "verifyTitle": "Verify",
+  "enterSixDigit": "Enter the 6-digit code",
+  "sentTo": "Sent to {phone}",
+  "@sentTo": {
+    "placeholders": {
+      "phone": {"type": "String"}
+    }
+  },
+  "resendRequested": "Resend requested (wire your SMS provider).",
+  "resendCode": "Resend code",
+  "resendIn": "Resend in 0:{seconds}",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "resendReady": "You can resend now",
+  "enterAllDigits": "Enter all 6 digits",
+  "verifyContinue": "Verify & continue",
+  "clientHomeTitle": "FixIt",
+  "activeBookings": "Active bookings",
+  "searchHint": "Search services or technicians",
+  "categories": "Categories",
+  "featuredTechnicians": "Featured technicians",
+  "seeAll": "See all",
+  "noTechniciansYet": "No technicians yet.",
+  "categoryPlumbing": "Plumbing",
+  "categoryElectrical": "Electrical",
+  "categoryCarpentry": "Carpentry",
+  "categoryHvac": "HVAC",
+  "categoryPainting": "Painting",
+  "categoryCleaning": "Cleaning",
+  "techniciansTitle": "Technicians",
+  "maxDistanceKm": "Max distance: {km} km",
+  "@maxDistanceKm": {
+    "placeholders": {
+      "km": {"type": "int"}
+    }
+  },
+  "minRating": "Minimum rating: {value}",
+  "@minRating": {
+    "placeholders": {
+      "value": {"type": "String"}
+    }
+  },
+  "sortDistance": "Distance",
+  "sortRating": "Rating",
+  "sortPrice": "Price",
+  "noTechniciansFilters": "No technicians match your filters.",
+  "serviceRequestTitle": "Service request",
+  "requestSubmitted": "Request submitted",
+  "jobLocation": "Job location",
+  "tapMapHint": "Tap the map to set the job site.",
+  "category": "Category",
+  "describeProblem": "Describe the problem",
+  "addPhotoOptional": "Add photo (optional)",
+  "imagesAttached": "{count} image(s) attached",
+  "@imagesAttached": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "submitRequest": "Submit request",
+  "pickLocationFirst": "Pick a location on the map.",
+  "locationError": "Location error",
+  "enableLocation": "Please enable location services and grant permissions to find nearby technicians.",
+  "liveTrackingTitle": "Live tracking",
+  "markerYourHome": "Your location",
+  "markerTechnician": "Technician",
+  "connectedLive": "Connected to live updates",
+  "connecting": "Connecting…",
+  "waitingTechGps": "Waiting for technician GPS (Socket `location-changed`)…",
+  "jobRequestsTitle": "Job requests",
+  "newJobPing": "New job ping — incoming request",
+  "incoming": "Incoming",
+  "active": "Active",
+  "noActiveJobs": "No active jobs. Accept a request to start.",
+  "accept": "Accept",
+  "earningsTitle": "Earnings",
+  "dailyRevenue": "Daily revenue",
+  "weeklyRevenue": "Weekly revenue",
+  "earningsDemoNote": "Demo data — connect /api/earnings when ready",
+  "activeTaskTitle": "Active task",
+  "statusLabel": "Status: {status}",
+  "@statusLabel": {
+    "placeholders": {
+      "status": {"type": "String"}
+    }
+  },
+  "directionsToClient": "Directions to client",
+  "onTheWayGps": "On the way (share GPS)",
+  "startWork": "Start work",
+  "finishWork": "Finish work",
+  "broadcastingGps": "Broadcasting location every 5s via Socket `update-live-location`.",
+  "bookingNotFound": "Booking not found",
+  "book": "Book",
+  "perHour": "{price}/hr",
+  "@perHour": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "kmShort": "{distance} km",
+  "@kmShort": {
+    "placeholders": {
+      "distance": {"type": "String"}
+    }
+  },
+  "hoursShort": "{hours} hrs",
+  "@hoursShort": {
+    "placeholders": {
+      "hours": {"type": "String"}
+    }
+  },
+  "appStartFailed": "FixIt failed to start.",
+  "specPlumber": "Plumber",
+  "specElectrician": "Electrician",
+  "specCarpenter": "Carpenter",
+  "specHvacTech": "HVAC",
+  "specPainter": "Painter",
+  "specGeneral": "General",
+  "editProfile": "Edit profile",
+  "saveChanges": "Save changes",
+  "profileUpdated": "Profile updated successfully",
+  "onlineStatus": "Online status",
+  "isOnline": "Is online",
+  "bio": "Bio",
+  "bioHint": "Tell us about yourself...",
+  "uploadPhoto": "Upload photo",
+  "reviews": "Reviews",
+  "noReviews": "No reviews yet",
+  "writeAReview": "Write a review",
+  "rating": "Rating",
+  "comment": "Comment",
+  "submit": "Submit",
+  "reviewSuccess": "Review submitted successfully",
+  "logout": "Logout",
+  "logoutConfirm": "Are you sure you want to log out?",
+  "logoutConfirmation": "Are you sure you want to log out?",
+  "acceptJobConfirmation": "Are you sure you want to accept this job and start working?",
+  "cancelJobConfirmation": "Are you sure you want to cancel this job?",
+  "cancelBookingConfirmation": "Are you sure you want to cancel this booking? This action cannot be undone.",
+  "cancelTaskConfirmation": "Are you sure you want to cancel this task?",
+  "yesCancel": "Yes, Cancel",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "technicianProfile": "Technician Profile",
+  "jobMap": "Job Map",
+  "refreshJobs": "Refresh Jobs",
+  "close": "Close",
+  "quickActions": "Quick Actions",
+  "refreshingJobs": "Refreshing jobs...",
+  "openTask": "Open Task",
+  "acceptJob": "Accept Job",
+  "selectCategory": "Select a category",
+  "categoryRequired": "Category is required",
+  "totalEstimate": "Total Estimate: ${price}",
+  "@totalEstimate": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "useCurrent": "Use Current",
+  "description": "Description",
+  "location": "Location",
+  "acceptAndStartJob": "Accept and Start Job",
+  "noAvailableJobs": "No available jobs in your area",
+  "kmAway": "{distance} km away",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {"type": "String"}
+    }
+  },
+  "findExpertToday": "Find your expert today",
+  "searchRadius": "Search Radius",
+  "searchRadiusDescription": "Find technicians within {radius} km of your location",
+  "@searchRadiusDescription": {
+    "placeholders": {
+      "radius": {"type": "int"}
+    }
+  },
+  "done": "Done",
+  "hideExperts": "Hide Experts",
+  "showExperts": "Show Experts",
+  "myLocation": "My Location",
+  "requestService": "Request Service",
+  "techOffline": "Technician is offline and cannot be booked.",
+  "techWorking": "Technician is currently working on another task.",
+  "bookingCancelled": "Booking Cancelled",
+  "techConfirmed": "Technician Confirmed! Tech is now on the way.",
+  "waitingForTech": "Waiting for {name}...",
+  "@waitingForTech": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "searchingForService": "Searching for {service}...",
+  "@searchingForService": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "workInProgress": "Work in progress",
+  "serviceCompleted": "Service Completed",
+  "pricePerHourLabel": "Price / hr",
+  "estDuration": "Est. Duration",
+  "totalEst": "Total Est.",
+  "assignedTechnician": "Assigned Technician",
+  "verified": "Verified",
+  "scheduledFor": "Scheduled for {date}",
+  "@scheduledFor": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "bookingStatusAccepted": "{service} Found",
+  "@bookingStatusAccepted": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "bookingStatusOnWay": "{service} is on the way",
+  "@bookingStatusOnWay": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "liveTracking": "Live Tracking",
+  "pending": "Pending",
+  "available": "Available",
+  "onTheWay": "On the way",
+  "chatTitle": "Chat",
+  "chatNoMessages": "No messages yet",
+  "chatTypeMessage": "Type a message...",
+  "chatBookingId": "Chat for Booking: {id}",
+  "@chatBookingId": {
+    "placeholders": {
+      "id": {"type": "String"}
+    }
+  },
+  "chatComingSoon": "Real-time chat implementation coming soon.",
+  "chatSent": "Sent",
+  "chatDelivered": "Delivered",
+  "chatRead": "Read",
+  "price": "Price",
+  "hours": "Hours",
+  "priceAmount": "${price}",
+  "@priceAmount": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "mon": "Mon",
+  "tue": "Tue",
+  "wed": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "sat": "Sat",
+  "sun": "Sun",
+  "weekShort": "W{number}",
+  "@weekShort": {
+    "placeholders": {
+      "number": {"type": "String"}
+    }
+  },
+  "invalidPrice": "Please enter a valid price",
+  "invalidHours": "Please enter valid hours",
+  "rateService": "Rate Service",
+  "howWasService": "How was the service?",
+  "reviewCommentHint": "Write your experience here...",
+  "submitReview": "Submit Review",
+  "reviewSubmitted": "Review submitted! Thank you.",
+  "skip": "Skip",
+  "start": "Start",
+  "statusWaitingConfirmation": "Waiting Confirmation",
+  "statusConfirmed": "Confirmed",
+  "statusOnWay": "On the Way",
+  "statusArrived": "Arrived",
+  "atDestination": "At Destination",
+  "arrivedAtClient": "ARRIVED AT CLIENT",
+  "statusStarted": "In Progress",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "paymentMethod": "Payment Method",
+  "cash": "Cash",
+  "card": "Card",
+  "wallet": "Wallet",
+  "paymentStatus": "Payment Status",
+  "payNow": "Pay Now",
+  "paymentSuccess": "Payment successful!",
+  "paymentFailed": "Payment failed. Please try again.",
+  "confirmPayment": "Confirm Payment",
+  "externalMaps": "External Maps",
+  "addProofImages": "Add Proof Images",
+  "newProofImages": "New Proof Images",
+  "drivingToClient": "DRIVING TO CLIENT",
+  "calculatingRoute": "Calculating route...",
+  "waitClientConfirmation": "Please wait for the client to confirm the price and duration before starting.",
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {"type": "String"}
+    }
+  },
+  "clientDefault": "Client",
+  "expertDefault": "Expert",
+  "errorMsg": "Error: {error}",
+  "bookingNoLongerActive": "Booking No Longer Active",
+  "bookingCancelledByClient": "The client has cancelled this booking.",
+  "bookingMovedBackToPending": "This booking has been moved back to pending state.",
+  "proofImages": "Proof Images"
+}

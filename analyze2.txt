@@ -1,0 +1,27 @@
+﻿Analyzing fixit_app...                                          
+
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\data\repositories\booking_repository.dart:166:9 - use_null_aware_elements
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\data\repositories\booking_repository.dart:191:9 - use_null_aware_elements
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\data\repositories\booking_repository.dart:192:9 - use_null_aware_elements
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\data\repositories\technician_repository.dart:26:9 - use_null_aware_elements
+   info - Unnecessary use of multiple underscores - lib\features\client\booking\service_request_page.dart:457:43 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\client\home\client_home_page.dart:295:38 - unnecessary_underscores
+warning - The value of the local variable 'theme' isn't used - lib\features\client\technicians\technician_list_page.dart:81:11 - unused_local_variable
+warning - The '!' will have no effect because the receiver can't be null - lib\features\client\tracking\live_tracking_cubit.dart:98:36 - unnecessary_non_null_assertion
+   info - Don't use 'BuildContext's across async gaps - lib\features\client\tracking\live_tracking_page.dart:182:57 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\client\tracking\live_tracking_page.dart:183:27 - use_build_context_synchronously
+   info - Unnecessary use of multiple underscores - lib\features\technician\jobs\tech_jobs_page.dart:482:32 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\technician\jobs\tech_jobs_page.dart:876:53 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\technician\jobs\tech_jobs_page.dart:876:57 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\technician\jobs\tech_jobs_page.dart:938:47 - unnecessary_underscores
+warning - The declaration '_showJobDetails' isn't referenced - lib\features\technician\jobs\tech_jobs_page.dart:1115:8 - unused_element
+   info - Unnecessary use of multiple underscores - lib\features\technician\jobs\tech_jobs_page.dart:1403:41 - unnecessary_underscores
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\technician\jobs\tech_jobs_page.dart:1511:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\technician\jobs\tech_jobs_page.dart:1539:43 - use_build_context_synchronously
+   info - Unnecessary use of multiple underscores - lib\features\technician\task\active_task_page.dart:409:57 - unnecessary_underscores
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\technician\task\active_task_page.dart:460:41 - use_build_context_synchronously
+warning - The value of the local variable 'theme' isn't used - lib\features\technician\task\active_task_page.dart:508:11 - unused_local_variable
+   info - Unnecessary use of multiple underscores - lib\features\technician\task\active_task_page.dart:758:49 - unnecessary_underscores
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\technician\task\active_task_page.dart:887:43 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\features\technician\task\active_task_page.dart:969:9 - use_build_context_synchronously
+

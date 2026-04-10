@@ -1,0 +1,374 @@
+{
+  "@@locale": "ar",
+  "appTitle": "فيكس إت",
+  "settings": "الإعدادات",
+  "appearance": "المظهر",
+  "language": "اللغة",
+  "themeSystem": "النظام",
+  "themeLight": "فاتح",
+  "themeDark": "داكن",
+  "langSystem": "افتراضي الجهاز",
+  "langEnglish": "الإنجليزية",
+  "langArabic": "العربية",
+  "splashServiceReachable": "الخدمة متاحة",
+  "splashOfflineDemo": "وضع غير متصل / تجريبي",
+  "onboardingSkip": "تخطي",
+  "onboardingNext": "التالي",
+  "onboardingGetStarted": "ابدأ",
+  "onboardingSlide1Title": "اعثر على خبراء بالقرب منك.",
+  "onboardingSlide1Subtitle": "احجز فنيين موثوقين للسباكة والكهرباء وغيرها.",
+  "onboardingSlide2Title": "تتبع الفني في الوقت الفعلي.",
+  "onboardingSlide2Subtitle": "شاهد التقدم على الخريطة من الإرسال حتى الوصول.",
+  "onboardingSlide3Title": "مدفوعات آمنة وتقييمات موثقة.",
+  "onboardingSlide3Subtitle": "أسعار شفافة وتقييمات مجتمعية يمكنك الوثوق بها.",
+  "welcomeBack": "مرحبًا بعودتك",
+  "signInSubtitle": "سجّل الدخول بالهاتف أو البريد",
+  "phoneOrEmail": "الهاتف أو البريد",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "signIn": "تسجيل الدخول",
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "newHere": "جديد هنا؟",
+  "createAccount": "إنشاء حساب",
+  "createAccountTitle": "إنشاء حساب",
+  "fullName": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "iAmA": "أنا",
+  "roleClient": "عميل",
+  "roleTechnician": "فني",
+  "specialization": "التخصص",
+  "register": "تسجيل",
+  "forgotPasswordTitle": "نسيت كلمة المرور",
+  "resetViaEmailOrPhone": "إعادة التعيين عبر البريد أو الهاتف",
+  "emailLabel": "البريد",
+  "phoneLabel": "الهاتف",
+  "sendCode": "إرسال الرمز",
+  "forgotPhoneDevNote": "رمز OTP مسجّل في سجل الخادم (تطوير). أضف /api/auth/reset-password-phone لإكمال التدفق.",
+  "resetPasswordTitle": "إعادة تعيين كلمة المرور",
+  "resetPasswordOpenFromEmail": "افتح هذه الشاشة من رابط إعادة التعيين في البريد.",
+  "newPasswordTitle": "كلمة مرور جديدة",
+  "passwordUpdated": "تم تحديث كلمة المرور. سجّل الدخول.",
+  "sixDigitCode": "رمز مكوّن من 6 أرقام",
+  "newPassword": "كلمة المرور الجديدة",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "passwordsNoMatch": "كلمتا المرور غير متطابقتين",
+  "updatePassword": "تحديث كلمة المرور",
+  "emailColon": "البريد: {email}",
+  "@emailColon": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "verifyTitle": "تحقق",
+  "enterSixDigit": "أدخل الرمز المكوّن من 6 أرقام",
+  "sentTo": "أُرسل إلى {phone}",
+  "@sentTo": {
+    "placeholders": {
+      "phone": {"type": "String"}
+    }
+  },
+  "resendRequested": "تم طلب إعادة الإرسال (اربط مزود الرسائل).",
+  "resendCode": "إعادة إرسال الرمز",
+  "resendIn": "إعادة الإرسال خلال 0:{seconds}",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {"type": "String"}
+    }
+  },
+  "resendReady": "يمكنك إعادة الإرسال الآن",
+  "enterAllDigits": "أدخل الـ 6 أرقام",
+  "verifyContinue": "تحقق ومتابعة",
+  "clientHomeTitle": "صلحها لى",
+  "activeBookings": "الحجوزات النشطة",
+  "searchHint": "ابحث عن خدمات أو فنيين",
+  "categories": "الفئات",
+  "featuredTechnicians": "فنيون مميزون",
+  "seeAll": "عرض الكل",
+  "noTechniciansYet": "لا يوجد فنيون بعد.",
+  "categoryPlumbing": "سباكة",
+  "categoryElectrical": "كهرباء",
+  "categoryCarpentry": "نجارة",
+  "categoryHvac": "تكييف",
+  "categoryPainting": "دهان",
+  "categoryCleaning": "تنظيف",
+  "techniciansTitle": "الفنيون",
+  "maxDistanceKm": "أقصى مسافة: {km} كم",
+  "@maxDistanceKm": {
+    "placeholders": {
+      "km": {"type": "int"}
+    }
+  },
+  "minRating": "أقل تقييم: {value}",
+  "@minRating": {
+    "placeholders": {
+      "value": {"type": "String"}
+    }
+  },
+  "sortDistance": "المسافة",
+  "sortRating": "التقييم",
+  "sortPrice": "السعر",
+  "noTechniciansFilters": "لا يوجد فنيون يطابقون عوامل التصفية.",
+  "serviceRequestTitle": "طلب خدمة",
+  "requestSubmitted": "تم إرسال الطلب",
+  "jobLocation": "موقع العمل",
+  "tapMapHint": "اضغط على الخريطة لتحديد موقع العمل.",
+  "category": "الفئة",
+  "describeProblem": "صف المشكلة",
+  "addPhotoOptional": "إضافة صورة (اختياري)",
+  "imagesAttached": "تم إرفاق {count} صورة",
+  "@imagesAttached": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "submitRequest": "إرسال الطلب",
+  "pickLocationFirst": "اختر موقعًا على الخريطة.",
+  "locationError": "خطأ في الموقع",
+  "enableLocation": "يرجى تفعيل خدمات الموقع ومنح الأذونات للعثور على فنيين قريبين.",
+  "liveTrackingTitle": "تتبع مباشر",
+  "markerYourHome": "موقعك",
+  "markerTechnician": "الفني",
+  "connectedLive": "متصل بالتحديثات المباشرة",
+  "connecting": "جارٍ الاتصال…",
+  "waitingTechGps": "بانتظار موقع الفني (Socket `location-changed`)…",
+  "jobRequestsTitle": "طلبات العمل",
+  "newJobPing": "تنبيه عمل جديد — طلب وارد",
+  "incoming": "وارد",
+  "active": "نشط",
+  "noActiveJobs": "لا توجد مهام نشطة. اقبل طلبًا للبدء.",
+  "accept": "قبول",
+  "earningsTitle": "الأرباح",
+  "dailyRevenue": "الإيراد اليومي",
+  "weeklyRevenue": "الإيراد الأسبوعي",
+  "earningsDemoNote": "بيانات تجريبية — اربط /api/earnings عند الجاهزية",
+  "activeTaskTitle": "مهمة نشطة",
+  "statusLabel": "الحالة: {status}",
+  "@statusLabel": {
+    "placeholders": {
+      "status": {"type": "String"}
+    }
+  },
+  "directionsToClient": "الاتجاهات إلى العميل",
+  "onTheWayGps": "في الطريق (مشاركة الموقع)",
+  "startWork": "بدء العمل",
+  "finishWork": "إنهاء العمل",
+  "broadcastingGps": "بث الموقع كل 5 ث عبر Socket `update-live-location`.",
+  "bookingNotFound": "الحجز غير موجود",
+  "book": "احجز",
+  "perHour": "{price}/ساعة",
+  "@perHour": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "kmShort": "{distance} كم",
+  "@kmShort": {
+    "placeholders": {
+      "distance": {"type": "String"}
+    }
+  },
+  "hoursShort": "{hours} ساعة",
+  "@hoursShort": {
+    "placeholders": {
+      "hours": {"type": "String"}
+    }
+  },
+  "appStartFailed": "تعذّر تشغيل فيكس إت.",
+  "specPlumber": "سبّاك",
+  "specElectrician": "كهربائي",
+  "specCarpenter": "نجّار",
+  "specHvacTech": "تكييف",
+  "specPainter": "دهّان",
+  "specGeneral": "عام",
+  "editProfile": "تعديل الملف الشخصي",
+  "saveChanges": "حفظ التغييرات",
+  "profileUpdated": "تم تحديث الملف الشخصي بنجاح",
+  "onlineStatus": "حالة الاتصال",
+  "isOnline": "متصل الآن",
+  "bio": "نبذة شخصية",
+  "bioHint": "أخبرنا عن نفسك...",
+  "uploadPhoto": "تحميل صورة",
+  "reviews": "التقييمات",
+  "noReviews": "لا توجد تقييمات بعد",
+  "writeAReview": "كتابة تقييم",
+  "rating": "التقييم",
+  "comment": "تعليق",
+  "submit": "إرسال",
+  "reviewSuccess": "تم إرسال التقييم بنجاح",
+  "logout": "تسجيل الخروج",
+  "logoutConfirm": "هل أنت متأكد من رغبتك في تسجيل الخروج؟",
+  "logoutConfirmation": "هل أنت متأكد من رغبتك في تسجيل الخروج؟",
+  "acceptJobConfirmation": "هل أنت متأكد من قبول هذه المهمة والبدء في العمل؟",
+  "cancelJobConfirmation": "هل أنت متأكد من إلغاء هذه المهمة؟",
+  "cancelBookingConfirmation": "هل أنت متأكد من إلغاء هذا الحجز؟ لا يمكن التراجع عن هذا الإجراء.",
+  "cancelTaskConfirmation": "هل أنت متأكد من إلغاء هذه المهمة؟",
+  "yesCancel": "نعم، إلغاء",
+  "cancel": "إلغاء",
+  "confirm": "تأكيد",
+  "technicianProfile": "ملف الفني",
+  "jobMap": "خريطة العمل",
+  "refreshJobs": "تحديث المهام",
+  "close": "إغلاق",
+  "quickActions": "إجراءات سريعة",
+  "refreshingJobs": "جارٍ تحديث المهام...",
+  "openTask": "فتح المهمة",
+  "acceptJob": "قبول المهمة",
+  "selectCategory": "اختر فئة",
+  "categoryRequired": "الفئة مطلوبة",
+  "totalEstimate": "الإجمالي التقديري: {price}$",
+  "@totalEstimate": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "useCurrent": "استخدام الموقع الحالي",
+  "description": "الوصف",
+  "location": "الموقع",
+  "acceptAndStartJob": "قبول وبدء المهمة",
+  "noAvailableJobs": "لا توجد مهام متاحة في منطقتك",
+  "kmAway": "على بعد {distance} كم",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {"type": "String"}
+    }
+  },
+  "findExpertToday": "ابحث عن خبيرك اليوم",
+  "searchRadius": "نطاق البحث",
+  "searchRadiusDescription": "ابحث عن فنيين ضمن {radius} كم من موقعك",
+  "@searchRadiusDescription": {
+    "placeholders": {
+      "radius": {"type": "int"}
+    }
+  },
+  "done": "تم",
+  "hideExperts": "إخفاء الخبراء",
+  "showExperts": "إظهار الخبراء",
+  "myLocation": "موقعي",
+  "requestService": "طلب خدمة",
+  "techOffline": "الفني غير متصل حالياً ولا يمكن حجزه.",
+  "techWorking": "الفني مشغول حالياً في مهمة أخرى.",
+  "bookingCancelled": "تم إلغاء الحجز",
+  "techConfirmed": "تم تأكيد الفني! الفني في الطريق الآن.",
+  "waitingForTech": "بانتظار {name}...",
+  "@waitingForTech": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "searchingForService": "جارٍ البحث عن {service}...",
+  "@searchingForService": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "workInProgress": "العمل جارٍ",
+  "serviceCompleted": "اكتملت الخدمة",
+  "pricePerHourLabel": "السعر / ساعة",
+  "estDuration": "المدة التقديرية",
+  "totalEst": "الإجمالي التقديري",
+  "assignedTechnician": "الفني المعين",
+  "verified": "موثق",
+  "scheduledFor": "مجدول في {date}",
+  "@scheduledFor": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "bookingStatusAccepted": "تم العثور على {service}",
+  "@bookingStatusAccepted": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "bookingStatusOnWay": "{service} في الطريق",
+  "@bookingStatusOnWay": {
+    "placeholders": {
+      "service": {"type": "String"}
+    }
+  },
+  "liveTracking": "تتبع مباشر",
+  "pending": "قيد الانتظار",
+  "available": "متاح",
+  "onTheWay": "في الطريق",
+  "chatTitle": "المحادثة",
+  "chatNoMessages": "لا توجد رسائل بعد",
+  "chatBookingId": "محادثة الحجز: {id}",
+  "@chatBookingId": {
+    "placeholders": {
+      "id": {"type": "String"}
+    }
+  },
+  "chatComingSoon": "سيتم تفعيل المحادثة المباشرة قريباً.",
+  "chatSent": "تم الإرسال",
+  "chatDelivered": "تم التسليم",
+  "chatRead": "تمت القراءة",
+  "chatTypeMessage": "اكتب رسالة...",
+  "price": "السعر",
+  "hours": "الساعات",
+  "priceAmount": "{price}$",
+  "@priceAmount": {
+    "placeholders": {
+      "price": {"type": "String"}
+    }
+  },
+  "mon": "إثنين",
+  "tue": "ثلاثاء",
+  "wed": "أربعاء",
+  "thu": "خميس",
+  "fri": "جمعة",
+  "sat": "سبت",
+  "sun": "أحد",
+  "weekShort": "أ{number}",
+  "@weekShort": {
+    "placeholders": {
+      "number": {"type": "String"}
+    }
+  },
+  "invalidPrice": "يرجى إدخال سعر صحيح",
+  "invalidHours": "يرجى إدخال عدد ساعات صحيح",
+  "rateService": "تقييم الخدمة",
+  "howWasService": "كيف كانت الخدمة؟",
+  "reviewCommentHint": "اكتب تجربتك هنا...",
+  "submitReview": "إرسال التقييم",
+  "reviewSubmitted": "تم إرسال التقييم! شكراً لك.",
+  "skip": "تخطي",
+  "start": "بدء",
+  "statusWaitingConfirmation": "بانتظار التأكيد",
+  "statusConfirmed": "مؤكد",
+  "statusOnWay": "في الطريق",
+  "statusArrived": "وصل الفني",
+  "atDestination": "في الوجهة",
+  "arrivedAtClient": "وصل إلى العميل",
+  "statusStarted": "قيد التنفيذ",
+  "statusCompleted": "مكتمل",
+  "statusCancelled": "ملغي",
+  "paymentMethod": "طريقة الدفع",
+  "cash": "نقداً",
+  "card": "بطاقة",
+  "wallet": "المحفظة",
+  "paymentStatus": "حالة الدفع",
+  "payNow": "ادفع الآن",
+  "paymentSuccess": "تم الدفع بنجاح!",
+  "paymentFailed": "فشل الدفع. يرجى المحاولة مرة أخرى.",
+  "confirmPayment": "تأكيد الدفع",
+  "externalMaps": "خرائط خارجية",
+  "addProofImages": "إضافة صور إثبات",
+  "newProofImages": "صور إثبات جديدة",
+  "drivingToClient": "جارٍ القيادة إلى العميل",
+  "calculatingRoute": "جارٍ حساب المسار...",
+  "waitClientConfirmation": "يرجى الانتظار حتى يؤكد العميل السعر والمدة قبل البدء.",
+  "minutesShort": "{minutes} دقيقة",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {"type": "String"}
+    }
+  },
+  "clientDefault": "العميل",
+  "expertDefault": "الخبير",
+  "errorMsg": "خطأ: {error}",
+  "bookingNoLongerActive": "الحجز لم يعد نشطاً",
+  "bookingCancelledByClient": "قام العميل بإلغاء هذا الحجز.",
+  "bookingMovedBackToPending": "تمت إعادة هذا الحجز إلى حالة الانتظار.",
+  "proofImages": "صور الإثبات"
+}
